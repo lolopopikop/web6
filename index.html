@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Калькулятор стоимости услуги</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Калькулятор стоимости услуги</h1>
+        <div class="calculator">
+            <div class="form-group">
+                <label for="quantity">Количество:</label>
+                <input type="number" id="quantity" name="quantity" min="1" value="1">
+            </div>
+
+            <div class="form-group">
+                <label>Тип услуги:</label>
+                <div class="radio-group">
+                    <label class="radio-item">
+                        <input type="radio" name="serviceType" value="1" checked>
+                        <span class="radio-custom"></span>
+                        Базовая услуга
+                    </label>
+                    <label class="radio-item">
+                        <input type="radio" name="serviceType" value="2">
+                        <span class="radio-custom"></span>
+                        Стандартная услуга
+                    </label>
+                    <label class="radio-item">
+                        <input type="radio" name="serviceType" value="3">
+                        <span class="radio-custom"></span>
+                        Премиум услуга
+                    </label>
+                </div>
+            </div>
+
+            <div class="form-group" id="options-group" style="display: none;">
+                <label for="serviceOption">Опция услуги:</label>
+                <select id="serviceOption" name="serviceOption">
+                    <option value="option1">Стандартная опция</option>
+                    <option value="option2">Расширенная опция</option>
+                    <option value="option3">Экспертная опция</option>
+                </select>
+            </div>
+
+            <div class="form-group" id="property-group" style="display: none;">
+                <label class="checkbox-item">
+                    <input type="checkbox" id="serviceProperty" name="serviceProperty">
+                    <span class="checkbox-custom"></span>
+                    Дополнительное свойство (приоритетное выполнение)
+                </label>
+            </div>
+
+            <div class="result" id="result">
+                Стоимость: 1000 рублей
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
